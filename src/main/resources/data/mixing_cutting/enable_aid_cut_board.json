@@ -1,0 +1,13 @@
+{
+  "type": "mixing_cutting:mix_cutting",
+   "category": "mixing_cutting:first",
+  "recipe_id": "cutt_promix_log_1",
+  "ingredients": [
+    {"tag": "minecraft:logs"}
+  ],
+  "result": {
+   "item": "cutt_promix:enable_cutting_board",
+    "count": 1
+  },
+  "process_time": 0
+}

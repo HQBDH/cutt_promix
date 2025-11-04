@@ -1,0 +1,9 @@
+{
+
+  "creativetab.cutt_promix.cutting_tab": "cutt_promix", 
+  "item.cutt_promix.enable_cutting_board": "Enable Cutting Board Aid Block",
+  "container.cutt_promix.cut_table": "Aided Cutting Board",
+  "block.cutt_promix.enable_cutting_board":"Enable Cutting Board Aid Block",
+    "gui.cutt_promix.tag_marker": "§7* Any item from tag§r"
+
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "cutt_promix:block/enable_cutting_board", "y": 0 },
+    "facing=south": { "model": "cutt_promix:block/enable_cutting_board", "y": 180 },
+    "facing=east": { "model": "cutt_promix:block/enable_cutting_board", "y": 90 }, 
+    "facing=west": { "model": "cutt_promix:block/enable_cutting_board", "y": 270 }
+  }
+}
